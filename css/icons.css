@@ -1,0 +1,24 @@
+@font-face {
+    font-display: block;
+    font-family: grewi-icons;
+    src: url("../fonts/icons.woff2") format("woff2"), url("../fonts/icons.woff") format("woff")
+}
+
+.gr::before,
+[class*=" gr-"]::before,
+[class^=gr-]::before {
+    display: inline-block;
+    font-family: grewi-icons !important;
+    font-style: normal;
+    font-weight: 400 !important;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    vertical-align: -.125em;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale
+}
+
+.gr-max::before {
+    content: "\0021"
+}
